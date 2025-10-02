@@ -4,14 +4,12 @@ export default function Page() {
   return (
     <section>
       <h1 className="mb-8 text-2xl font-semibold tracking-tighter">
-        My Portfolio
+        Kelompok: ThreeSome
+        Satriyo Tharikh dan Ridho
       </h1>
+      <img width={150} src="https://img.lovepik.com/original_origin_pic/18/06/23/1338242ad343bd15f8827227abc94609.png_wh860.png" alt="Hero" />
       <p className="mb-4">
-        {`I'm a Vim enthusiast and tab advocate, finding unmatched efficiency in
-        Vim's keystroke commands and tabs' flexibility for personal viewing
-        preferences. This extends to my support for static typing, where its
-        early error detection ensures cleaner code, and my preference for dark
-        mode, which eases long coding sessions by reducing eye strain.`}
+        {`Tiga orang sedang besama-sama berswafoto tiga orang itu bernama:Feman,narkan,Hasnan. mereka sedang reuni masalah warisan rumah, dan siapa yang berhak mendapatkan hak paten peman sebagai anak dari hasnan dan narkan.`}
       </p>
       <div className="my-8">
         <BlogPosts />
